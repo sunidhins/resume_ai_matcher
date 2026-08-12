@@ -26,30 +26,6 @@ An AI-powered resume screening system built using **Python, Scikit-learn, Stream
 * **PyPDF2**
 * **NLTK**
 
----
-
-## 📂 Project Structure
-
-```text
-resume_ai_matcher/
-│
-├── app.py
-├── README.md
-├── requirements.txt
-│
-├── data/
-│   ├── job_description.txt
-│   ├── resume1.txt
-│   ├── resume2.txt
-│   └── resume3.txt
-│
-├── models/
-│   └── skill_keywords.py
-│
-└── utils/
-    ├── text_cleaner.py
-    └── pdf_reader.py
-```
 
 ## 📊 Sample Output
 
