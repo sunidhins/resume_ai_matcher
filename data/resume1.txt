@@ -1,0 +1,9 @@
+SUNIDHI N S
+
+Python AI/ML Developer with hands-on experience in Python, SQL, MySQL, Machine Learning, Deep Learning, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, Streamlit, Git, GitHub, Linux, TensorFlow, PyTorch, and Power BI.
+
+Projects:
+- Smart Resume Screening & Job Match Predictor
+- EEG Based Smart Home Automation
+
+Experience with dashboard development, AI model deployment, and data analytics.

@@ -1,0 +1,10 @@
+SUNIDHI N S
+
+Electronics and Communication Engineering student with strong skills in Python, SQL, MySQL, Machine Learning, Data Analysis, Pandas, NumPy, Git, GitHub, Linux, Streamlit, NLP, and Scikit-learn.
+
+Projects:
+- Smart Resume Screening & Job Match Predictor using Python, Streamlit, NLP, TF-IDF, and Scikit-learn
+- EEG Based Smart Home Automation
+
+Technical Skills:
+Python, SQL, MySQL, Pandas, NumPy, Machine Learning, Data Analysis, Git, GitHub, Linux, Streamlit, NLP, Scikit-learn, MATLAB, Embedded Systems

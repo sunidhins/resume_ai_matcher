@@ -1,0 +1,3 @@
+Python Developer with experience in Python, SQL, MySQL, Machine Learning, Data Analysis, Pandas, NumPy, Scikit-learn, Streamlit, Git, GitHub, and Linux.
+
+Built data analysis dashboards and machine learning projects using Python.

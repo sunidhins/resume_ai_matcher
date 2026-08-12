@@ -1,0 +1,1 @@
+We are hiring a Python AI/ML Developer with strong skills in Python, SQL, MySQL, Machine Learning, Deep Learning, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, Streamlit, Git, GitHub, Linux, TensorFlow, PyTorch, and Power BI. Experience in AI projects, dashboard development, and model deployment is preferred.

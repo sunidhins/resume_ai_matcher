@@ -1,0 +1,3 @@
+Software Engineer with skills in Python, SQL, Data Analysis, Pandas, NumPy, Git, GitHub, Linux, and basic Machine Learning.
+
+Worked on automation scripts and data processing applications.

@@ -1,0 +1,1 @@
+Looking for a Python developer with knowledge of SQL, Machine Learning, Data Analysis, Pandas, Git, GitHub, Linux, and Streamlit. Experience with NLP and Scikit-learn is preferred.
